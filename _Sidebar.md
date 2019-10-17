@@ -1,1 +1,2 @@
-this is a sidebar
+1. this is a sidebar
+2. another
